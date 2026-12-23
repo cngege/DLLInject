@@ -1,12 +1,16 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <OutputType>WinExe</OutputType>
+    <!-- 控制台子系统：CLI 可直接在 cmd/PowerShell 中同步调用并拿到输出与退出码。
+         UI 模式在 Program.Main 中调用 FreeConsole 释放启动时附带的控制台。 -->
+    <OutputType>Exe</OutputType>
     <TargetFramework>net9.0-windows7.0</TargetFramework>
     <UseWindowsForms>true</UseWindowsForms>
     <ApplicationIcon>bitbug_form.ico</ApplicationIcon>
     <Nullable>disable</Nullable>
     <PlatformTarget>AnyCPU</PlatformTarget>
+    <AssemblyVersion>2.0.0</AssemblyVersion>
+    <FileVersion>2.0.0</FileVersion>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
